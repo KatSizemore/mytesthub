@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cowboy_hat",
+  "source_file": "Cowboy.sas",
+  "source_blob_sha": "adfa89083bb8cc89c2168b14e5bfc4d713b73df3",
+  "source_commit": "a9c8a5a00e2d265fa806ba2458c1831583c0e44d",
+  "notes": "Unmodified end-to-end: generates a 3D surface (a sine-wave 'cowboy hat') via a DATA step + PROC G3D, then a small extra DATA step and PROC PRINT of sashelp.class appended later in the file. No sample data needed -- everything is generated inline or drawn from sashelp. Only autoexec.sas (options obs=100) was added; script.sas is byte-identical to the repo's Cowboy.sas."
+}

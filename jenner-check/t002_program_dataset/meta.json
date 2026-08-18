@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_program_dataset",
+  "source_file": "Program.sas",
+  "source_blob_sha": "1d842f7991020817a94c451083478b8f09e07c31",
+  "source_commit": "a9c8a5a00e2d265fa806ba2458c1831583c0e44d",
+  "notes": "Unmodified single-statement DATA step (data oen; x=1; run;) -- the repo's shortest script. No sample data needed. Kept as a separate bundle from Cowboy.sas for diversity: it's a bare DATA step with no PROC, distinct from the PROC G3D / PROC PRINT techniques exercised there."
+}
