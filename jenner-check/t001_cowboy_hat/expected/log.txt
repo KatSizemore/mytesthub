@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: GOPTIONS CBACK=black.
+NOTE: DATA hat
+
+
+NOTE: Wrote hat (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to The Cowboy Hat.
+NOTE: Option TITLE2 changed to  .
+NOTE: PROC G3D data=hat
+
+NOTE: ODS plot written: g3d_surface.spec.json
+NOTE: DATA one
+
+
+NOTE: Wrote one (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=sashelp.class
+
+NOTE: PROC PRINT completed: 19 observations printed, 5 variables
